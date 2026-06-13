@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portafolio de artista web y disenador de videojuegos. Concepto visual, interfaces inmersivas y experiencias interactivas."
+    />
+    <title>Artista Web | Portafolio de Diseno de Videojuegos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Artista Web",
+        "jobTitle": "Disenador de Videojuegos y Artista Web",
+        "description": "Creo universos visuales para videojuegos y experiencias web inmersivas.",
+        "url": "https://example.com",
+        "knowsAbout": [
+          "Game UI Design",
+          "Concept Art",
+          "Worldbuilding",
+          "Web Art Direction"
+        ],
+        "hasOccupation": {
+          "@type": "Occupation",
+          "name": "Video Game Designer"
+        },
+        "sameAs": [
+          "https://www.behance.net/",
+          "https://www.artstation.com/",
+          "https://www.instagram.com/"
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+    <header class="site-header" aria-label="Cabecera principal">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">AW</span>
+        <p class="brand-text">Artista Web</p>
+      </div>
+      <nav aria-label="Navegacion principal">
+        <ul class="nav-list">
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#sobre-mi">Sobre mi</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="eyebrow">Portafolio creativo</p>
+          <h1 id="hero-title">Diseno mundos, interfaces y emociones para videojuegos</h1>
+          <p class="hero-copy">
+            Soy artista web y disenador de videojuegos. Conecto narrativa visual,
+            direccion de arte y experiencia de usuario para crear universos memorables.
+          </p>
+          <div class="hero-actions" aria-label="Acciones destacadas">
+            <a class="button primary" href="#proyectos">Ver trabajos</a>
+            <a class="button ghost" href="#contacto">Colaborar</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Resumen de especialidades">
+          <h2>Especialidades</h2>
+          <ul>
+            <li>Arte conceptual para videojuegos</li>
+            <li>UI inmersiva para gameplays</li>
+            <li>Direccion visual para experiencias web</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section id="proyectos" class="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Trabajo reciente</p>
+          <h2 id="projects-title">Proyectos destacados</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card" aria-labelledby="project-1-title">
+            <img
+              src="https://images.unsplash.com/photo-1579373903781-fd5c0c30c4cd?auto=format&fit=crop&w=1200&q=80"
+              alt="Interfaz futurista para videojuego de ciencia ficcion"
+            />
+            <div class="card-content">
+              <h3 id="project-1-title">Neon Protocol</h3>
+              <p>
+                Sistema UI para RPG tactico: inventario, HUD de combate y menu narrativo.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="project-2-title">
+            <img
+              src="https://images.unsplash.com/photo-1534423861386-85a16f5d13fd?auto=format&fit=crop&w=1200&q=80"
+              alt="Escenario fantastico con arquitectura monumental"
+            />
+            <div class="card-content">
+              <h3 id="project-2-title">Ruins of Aether</h3>
+              <p>
+                Concept art para mundo abierto: biomas, arquitectura y direccion de color.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="project-3-title">
+            <img
+              src="https://images.unsplash.com/photo-1486572788966-cfd3df1f5b42?auto=format&fit=crop&w=1200&q=80"
+              alt="Composicion visual para sitio web interactivo de videojuego"
+            />
+            <div class="card-content">
+              <h3 id="project-3-title">Echoes Landing</h3>
+              <p>
+                Landing promocional para lanzamiento indie con animaciones y storytelling visual.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="sobre-mi" class="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">Perfil</p>
+          <h2 id="about-title">Sobre mi enfoque</h2>
+        </div>
+        <p>
+          Trabajo desde la interseccion entre arte y producto: defino lenguaje visual,
+          jerarquia de informacion y tono emocional para que cada pantalla se sienta viva.
+        </p>
+        <p>
+          Mi objetivo es transformar ideas en experiencias jugables y memorables,
+          cuidando tanto la estetica como la claridad de uso.
+        </p>
+      </section>
+    </main>
+
+    <footer id="contacto" class="site-footer" aria-labelledby="contact-title">
+      <h2 id="contact-title">Hablemos de tu proximo videojuego</h2>
+      <p>
+        Disponible para direccion de arte, diseno de interfaces y portafolios promocionales.
+      </p>
+      <a class="button primary" href="mailto:artistaweb@example.com" aria-label="Enviar correo a Artista Web">
+        Enviar correo
+      </a>
+    </footer>
+  </body>
+</html>

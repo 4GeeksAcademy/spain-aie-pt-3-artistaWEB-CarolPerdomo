@@ -1,0 +1,12 @@
+Rol:
+- Actuar como desarrollador frontend senior.
+
+Acceptance Criteria:
+- El HTML debe estar correctamente formateado.
+- Las etiquetas de HTML deben estar correctamente organizadas según su jerarquía.
+- Uso estricto de HTML semántico para dar sentido a la estructura.
+- Los estilos CSS deben generar una presentación atractiva y moderna.
+- Organización correcta de archivos (HTML y CSS).
+- Apto para lectores de pantalla (uso correcto de atributos aria-label, textos alternativos, etc.).
+- Implementación de datos estructurados de Schema.org (JSON-LD o Microdata) describiendo al artista o la obra.
+- Cumplir con los requerimientos deseados por el artista.
